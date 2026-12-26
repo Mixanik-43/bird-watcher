@@ -1,6 +1,10 @@
-# bird-watcher
+# Анализ изображений птиц
 
-Два задания на фотографиях птиц:
+1. [Классификация видов птиц с помощью CNN](https://www.kaggle.com/competitions/bird-watcher-cub8)
+2. [Ответы на вопросы о птицах на фото с помощью LoRA-дообучения Vision-Language Model.](https://www.kaggle.com/competitions/bird-watcher-yes-no)
+
+<details>
+<summary>Ноутбуки и запуск</summary>
 
 1. [ResNet](notebooks/01_resnet.ipynb): классификатор и цикл обучения.
 2. [VLM + LoRA](notebooks/02_vlm.ipynb): LoRA-слой, токенизация и вопросы к изображению. В конце — описание птицы, teacher forcing и генерация по токенам.
@@ -24,5 +28,7 @@ python scripts/prepare_data.py
 Готовый набор можно подключить через Upload input.
 
 [Как добавить свои фотографии](docs/data.md).
+
+</details>
 
 Код — MIT. Условия использования изображений — в [DATA_LICENSE](DATA_LICENSE).
