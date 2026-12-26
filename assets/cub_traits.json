@@ -1,0 +1,5941 @@
+{
+  "2591": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "buff"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2593": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "white"
+    ],
+    "breast_color": [
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2595": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "grey"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2597": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "red"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2598": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2601": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "brown",
+      "white"
+    ],
+    "back_color": [
+      "brown",
+      "white"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2602": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "orange",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "orange",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "orange",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2605": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "brown"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2608": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2612": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "orange",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "orange",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2615": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown",
+      "grey"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "brown"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2616": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2620": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2621": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "buff"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown",
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2623": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey",
+      "black",
+      "buff"
+    ],
+    "bill_color": [
+      "orange",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2625": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2626": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2629": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2634": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2635": {
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "2637": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2638": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "orange",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "orange",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2639": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "grey",
+      "orange"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2641": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "black",
+      "white"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2642": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "2643": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "white"
+    ],
+    "back_color": [
+      "brown",
+      "white"
+    ],
+    "breast_color": [
+      "brown",
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown",
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2644": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "bill_color": [
+      "orange",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2645": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "black",
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2646": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2647": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "white",
+      "buff"
+    ],
+    "breast_color": [
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "orange",
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2714": {
+    "wing_color": [
+      "brown",
+      "yellow",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2718": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "yellow",
+      "black",
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2719": {},
+  "2720": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "back_color": [
+      "orange",
+      "buff"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous",
+      "black"
+    ],
+    "bill_color": [
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2721": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2722": {
+    "bill_shape": [
+      "cone"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "buff"
+    ]
+  },
+  "2723": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "black"
+    ],
+    "bill_color": [
+      "grey",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2724": {
+    "bill_shape": [
+      "cone"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "brown",
+      "buff"
+    ]
+  },
+  "2726": {
+    "bill_shape": [
+      "cone"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "buff"
+    ]
+  },
+  "2728": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "iridescent",
+      "white",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2729": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "grey",
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2732": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "yellow"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "pink"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2734": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "black",
+      "white",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2739": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "yellow"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2741": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2742": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2743": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "yellow",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "red",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2745": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "grey",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "black",
+      "white",
+      "red"
+    ],
+    "bill_color": [
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2747": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "yellow"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2748": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "iridescent"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "2749": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous",
+      "red"
+    ],
+    "bill_color": [
+      "pink"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2750": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2754": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey",
+      "black",
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "white"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "2755": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2756": {
+    "wing_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2757": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2758": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "white",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2759": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2762": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "2768": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5030": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "olive"
+    ],
+    "bill_color": [
+      "yellow"
+    ]
+  },
+  "5032": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "blue",
+      "brown",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "iridescent",
+      "olive",
+      "green"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5033": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "blue",
+      "grey",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey",
+      "white"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "forehead_color": [
+      "blue",
+      "green"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5035": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "blue",
+      "brown",
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "iridescent",
+      "olive"
+    ],
+    "bill_color": [
+      "yellow",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5037": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "black"
+    ],
+    "bill_color": [
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "5038": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5039": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "blue",
+      "grey"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "5040": {},
+  "5042": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "blue",
+      "brown",
+      "white"
+    ],
+    "back_color": [
+      "blue",
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "blue"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5043": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "blue",
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "blue",
+      "grey",
+      "black"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "forehead_color": [
+      "green"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5044": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5047": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "blue",
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "black"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "blue",
+      "olive",
+      "black"
+    ],
+    "forehead_color": [
+      "blue",
+      "iridescent",
+      "grey"
+    ],
+    "bill_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5048": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "white"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "orange"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5050": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "olive"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5052": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "white",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "iridescent"
+    ],
+    "forehead_color": [
+      "iridescent"
+    ],
+    "bill_color": [
+      "yellow",
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5053": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey"
+    ],
+    "forehead_color": [
+      "iridescent",
+      "green"
+    ],
+    "bill_color": [
+      "orange"
+    ]
+  },
+  "5054": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "white"
+    ],
+    "back_color": [
+      "black",
+      "white"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "yellow"
+    ]
+  },
+  "5058": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "rufous",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "rufous",
+      "black",
+      "white"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "rufous"
+    ],
+    "forehead_color": [
+      "olive"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5063": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "yellow",
+      "buff"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "5064": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "grey",
+      "olive"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5065": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "rufous",
+      "green",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "orange"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5067": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "white"
+    ],
+    "back_color": [
+      "brown",
+      "white"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "green"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "5068": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "olive",
+      "black"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "5069": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "brown",
+      "grey"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "iridescent",
+      "olive"
+    ],
+    "bill_color": [
+      "yellow",
+      "orange"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5073": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black"
+    ],
+    "breast_color": [
+      "brown",
+      "black"
+    ],
+    "forehead_color": [
+      "brown",
+      "black"
+    ],
+    "bill_color": [
+      "orange",
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "5075": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "rufous"
+    ],
+    "forehead_color": [
+      "green"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "5076": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "black"
+    ],
+    "breast_color": [
+      "grey",
+      "black"
+    ],
+    "forehead_color": [
+      "iridescent",
+      "black"
+    ],
+    "bill_color": [
+      "yellow",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "5079": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "white",
+      "buff"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "green"
+    ],
+    "bill_color": [
+      "yellow",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "5080": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "purple"
+    ],
+    "back_color": [
+      "purple",
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "5083": {
+    "bill_shape": [
+      "spatulate"
+    ],
+    "wing_color": [
+      "brown",
+      "white"
+    ],
+    "back_color": [
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "yellow",
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6208": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6213": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6214": {
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6216": {
+    "bill_shape": [
+      "hooked"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6218": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6219": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6220": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6223": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6224": {
+    "bill_shape": [
+      "curved_(up_or_down)"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6228": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6230": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6233": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6235": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6237": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6238": {},
+  "6239": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6240": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6242": {
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6243": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "breast_color": [
+      "grey",
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "6246": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6247": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6248": {
+    "bill_shape": [
+      "dagger"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6249": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "iridescent",
+      "black"
+    ],
+    "back_color": [
+      "iridescent",
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "iridescent",
+      "black"
+    ],
+    "forehead_color": [
+      "iridescent",
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6250": {
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6251": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6256": {
+    "bill_shape": [
+      "curved_(up_or_down)"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6257": {
+    "bill_shape": [
+      "hooked"
+    ],
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6258": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "iridescent"
+    ],
+    "back_color": [
+      "iridescent"
+    ],
+    "breast_color": [
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "6261": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ]
+  },
+  "6854": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "yellow",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6857": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "grey"
+    ],
+    "back_color": [
+      "brown",
+      "grey"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey"
+    ],
+    "bill_color": [
+      "brown",
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6858": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "brown",
+      "black"
+    ],
+    "bill_color": [
+      "yellow",
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "6861": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "grey",
+      "black",
+      "white"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6863": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "white"
+    ],
+    "breast_color": [
+      "grey",
+      "black"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6864": {
+    "bill_shape": [
+      "cone"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "black"
+    ],
+    "forehead_color": [
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "6865": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6869": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6871": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6873": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "orange",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "orange",
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6874": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "rufous"
+    ],
+    "back_color": [
+      "brown",
+      "rufous"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6876": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "iridescent"
+    ],
+    "back_color": [
+      "iridescent"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6877": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6878": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6879": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "breast_color": [
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6880": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6882": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6885": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "iridescent"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6886": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "grey"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6887": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "buff"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6889": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6890": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6891": {
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ]
+  },
+  "6892": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "grey"
+    ],
+    "back_color": [
+      "brown",
+      "grey"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey"
+    ],
+    "bill_color": [
+      "brown",
+      "grey"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6896": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "black"
+    ],
+    "forehead_color": [
+      "brown",
+      "white"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "6899": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "brown",
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "6900": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6905": {},
+  "6907": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "6909": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "white"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7867": {},
+  "7868": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "brown",
+      "buff"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7869": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "orange",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "orange",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "orange",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey",
+      "orange",
+      "buff"
+    ],
+    "bill_color": [
+      "brown",
+      "orange",
+      "buff"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "7870": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "fan-shaped_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "grey",
+      "black"
+    ],
+    "forehead_color": [
+      "brown",
+      "grey",
+      "black"
+    ],
+    "bill_color": [
+      "brown",
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7871": {
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7872": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7873": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "black",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7875": {
+    "back_color": [
+      "grey",
+      "white"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "white"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "7876": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown",
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7878": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "yellow",
+      "black",
+      "red"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7880": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7881": {},
+  "7883": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "7885": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7886": {
+    "bill_shape": [
+      "cone"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ]
+  },
+  "7890": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "orange"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "yellow"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "7892": {},
+  "7896": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "white"
+    ],
+    "bill_color": [
+      "brown",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7898": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7899": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "black"
+    ],
+    "breast_color": [
+      "grey",
+      "white"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7900": {
+    "wing_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7902": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7905": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown",
+      "white"
+    ]
+  },
+  "7910": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "7911": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "bill_color": [
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7912": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "brown"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7914": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7916": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "brown",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "black",
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7921": {
+    "bill_shape": [
+      "cone"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "orange",
+      "black"
+    ],
+    "forehead_color": [
+      "black",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "7929": {
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7930": {
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "7934": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7935": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "orange",
+      "black"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7936": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "orange"
+    ],
+    "forehead_color": [
+      "orange",
+      "black"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7937": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "orange"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "orange"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7938": {},
+  "7939": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "blue",
+      "black"
+    ],
+    "back_color": [
+      "blue",
+      "black"
+    ],
+    "breast_color": [
+      "brown",
+      "black"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7940": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black",
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7941": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "orange"
+    ],
+    "forehead_color": [
+      "orange",
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7945": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "orange",
+      "buff"
+    ],
+    "forehead_color": [
+      "orange",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7946": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "blue"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "rufous"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7948": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "black"
+    ],
+    "back_color": [
+      "brown",
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "black"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7954": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "blue",
+      "black"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7957": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "blue",
+      "black"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "black",
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7958": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black",
+      "white",
+      "buff"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7959": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "brown"
+    ]
+  },
+  "7960": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7961": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "blue",
+      "black"
+    ],
+    "back_color": [
+      "blue",
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "orange"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7962": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "black"
+    ],
+    "back_color": [
+      "grey",
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black",
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7964": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "orange",
+      "black"
+    ],
+    "breast_color": [
+      "orange",
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "blue"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "7966": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "orange"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7968": {
+    "bill_shape": [
+      "cone"
+    ],
+    "bill_color": [
+      "black",
+      "buff"
+    ]
+  },
+  "7969": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown",
+      "buff"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7972": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "blue"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "blue",
+      "white"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7976": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "breast_color": [
+      "white",
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "yellow",
+      "orange"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "7977": {},
+  "7979": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "blue",
+      "grey"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "orange"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7982": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "blue"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "brown",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "7983": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black"
+    ],
+    "back_color": [
+      "blue"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "blue"
+    ],
+    "forehead_color": [
+      "blue"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "10842": {
+    "wing_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10843": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "orange",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "10849": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "red"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black",
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10850": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey",
+      "orange"
+    ],
+    "bill_color": [
+      "black",
+      "white"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10851": {
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10852": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10853": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "red"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "rufous"
+    ],
+    "bill_color": [
+      "black",
+      "buff"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "10854": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black",
+      "red"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10855": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "10859": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "white",
+      "red"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "breast_color": [
+      "white",
+      "red"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10863": {
+    "bill_shape": [
+      "specialized"
+    ],
+    "wing_color": [
+      "black",
+      "white",
+      "red",
+      "buff"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10867": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "red"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "black",
+      "buff"
+    ],
+    "forehead_color": [
+      "red",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10870": {
+    "bill_shape": [
+      "cone"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "white"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "10871": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "black"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "spotted"
+    ]
+  },
+  "10873": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown"
+    ],
+    "tail_shape": [
+      "rounded_tail"
+    ],
+    "breast_color": [
+      "brown"
+    ],
+    "forehead_color": [
+      "brown"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "10874": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "orange",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "10877": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "black",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "black"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10878": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "grey"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "grey"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10880": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "pointed_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "grey",
+      "pink"
+    ],
+    "bill_color": [
+      "iridescent",
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10884": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "buff"
+    ],
+    "back_color": [
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "forehead_color": [
+      "red"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "10885": {
+    "bill_shape": [
+      "hooked_seabird"
+    ],
+    "wing_color": [
+      "grey",
+      "yellow",
+      "black"
+    ],
+    "back_color": [
+      "purple",
+      "grey",
+      "buff"
+    ],
+    "forehead_color": [
+      "brown",
+      "buff"
+    ],
+    "bill_color": [
+      "grey",
+      "black"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10888": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "rufous",
+      "grey"
+    ],
+    "forehead_color": [
+      "rufous",
+      "grey"
+    ],
+    "bill_color": [
+      "grey"
+    ]
+  },
+  "10890": {
+    "bill_shape": [
+      "cone"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "10893": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ]
+  },
+  "10894": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "grey",
+      "black",
+      "white"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10895": {
+    "bill_shape": [
+      "all-purpose"
+    ],
+    "wing_color": [
+      "yellow",
+      "black",
+      "white",
+      "red"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "forehead_color": [
+      "red",
+      "buff"
+    ],
+    "bill_color": [
+      "grey"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10896": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "brown"
+    ],
+    "back_color": [
+      "brown",
+      "buff"
+    ],
+    "tail_shape": [
+      "notched_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange",
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  },
+  "10897": {
+    "wing_color": [
+      "black",
+      "white",
+      "buff"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "tail_shape": [
+      "forked_tail"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "buff"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "striped"
+    ]
+  },
+  "10899": {
+    "wing_color": [
+      "grey",
+      "black",
+      "white",
+      "red"
+    ],
+    "back_color": [
+      "grey",
+      "buff"
+    ],
+    "breast_color": [
+      "buff"
+    ],
+    "forehead_color": [
+      "orange",
+      "buff"
+    ],
+    "wing_pattern": [
+      "multi-colored"
+    ]
+  },
+  "10901": {
+    "bill_shape": [
+      "cone"
+    ],
+    "wing_color": [
+      "grey"
+    ],
+    "tail_shape": [
+      "squared_tail"
+    ],
+    "breast_color": [
+      "grey"
+    ],
+    "forehead_color": [
+      "orange"
+    ],
+    "bill_color": [
+      "black"
+    ],
+    "wing_pattern": [
+      "solid"
+    ]
+  }
+}
