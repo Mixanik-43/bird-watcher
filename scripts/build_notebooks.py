@@ -374,31 +374,22 @@ vlm.append(md('''<details><summary>Подсказка и ориентир для
 </details>'''))
 vlm += [md('''## От одного слова к описанию
 
-Соберём короткие подписи из четырёх уверенно размеченных признаков. Это синтетические фразы. Пропущенный признак нельзя считать отрицательным. Сохраним прежнее разбиение по фотографиям.
+Используем дополнительные метки CUB для каждого снимка. У крыла может быть несколько цветов. Берём все положительные метки с уверенностью 3 или 4, пропускаем неизвестные и противоречивые. Описание составлено по шаблону и может расходиться с тем, что видно на фото.
+
+Сравните двух щеглов. Какие слова меняются между снимками одного вида? Какие признаки модель могла бы угадать по виду?
 
 При **teacher forcing** модель видит правильное начало фразы. Каузальная маска позволяет за один проход предсказать каждый следующий токен, не подглядывая вперёд. При генерации модель продолжает собственный текст.
 '''),code('''
-def captions(questions):
-    groups = {}
-    for q in questions:
-        groups.setdefault(q["image"], {})[q["task"]] = q["answer"]
-    rows = []
-    for image, attrs in sorted(groups.items()):
-        if len(attrs) != 4:
-            continue
-        def state(key):
-            return "is" if attrs[key] == "yes" else "is not"
-        answer = (f"The bill {state('has_bill_shape::cone')} cone-shaped. "
-                  f"The breast {state('has_breast_color::white')} white. "
-                  f"The wing {state('has_wing_color::black')} black and "
-                  f"{state('has_wing_pattern::striped')} striped.")
-        rows.append(dict(image=image, question="Describe the bird in three sentences. "
-            "Is the bill cone-shaped? Is the breast white? Is the wing black, and is it striped?",
-            answer=answer))
-    return rows
-
-train_caps, val_caps = captions(train_qa), captions(val_qa)
-print(len(train_caps), len(val_caps), train_caps[0]["answer"])
+from birdlab.captions import make_captions
+from IPython.display import display
+from birdlab.data import open_rgb
+train_caps = make_captions(DATA, "train")
+val_caps = make_captions(DATA, "val")
+print(len(train_caps), len(val_caps), len({x["answer"] for x in train_caps}))
+for row in val_caps:
+    if row["image_id"] in (2741, 2749):
+        display(open_rgb(row["image"]))
+        print(row["answer"])
 assert not {x["image"] for x in train_caps} & {x["image"] for x in val_caps}
 '''),
 exercise('''### TODO 3 — ошибка на каждом токене
@@ -446,14 +437,14 @@ def inspect_caption(row):
     del output
     prompt = processor.apply_chat_template(messages(row), tokenize=True, add_generation_prompt=True,
         enable_thinking=False, return_dict=True, return_tensors="pt").to(DEVICE)
-    ids = restored.generate(**prompt, do_sample=False, max_new_tokens=64)
+    ids = restored.generate(**prompt, do_sample=False, max_new_tokens=128)
     print("Генерация:", processor.decode(ids[0, prompt["input_ids"].shape[1]:], skip_special_tokens=True))
 
-sample = val_caps[0]
+sample = next(x for x in val_caps if x["image_id"] == 2749)
 inspect_caption(sample)
-other = next(x for x in val_caps if x["answer"] != sample["answer"])
+other = next(x for x in val_caps if x["image_id"] == 2741)
 inspect_caption(dict(sample, image=other["image"]))
-'''),md('''Во втором прогоне меняется только фотография. Эталон намеренно остаётся прежним. Где сильнее меняется вероятность — на словах шаблона или на признаках? Поменяйте первое is на is not в эталоне и повторите опыт. Почему это может изменить следующие вероятности при teacher forcing, а свободная генерация при том же изображении остаётся прежней?''')]
+'''),md('''Во втором прогоне меняется только фотография. Эталон намеренно остаётся прежним. Где сильнее меняется вероятность — на словах шаблона или на признаках? Замените один цвет в эталоне другим и повторите опыт. Почему это может изменить следующие вероятности при teacher forcing, а свободная генерация при том же изображении остаётся прежней?''')]
 
 def write(name, cells, solved):
     result = []
