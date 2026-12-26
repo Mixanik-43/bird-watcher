@@ -353,11 +353,107 @@ import gc
 gc.collect()
 if torch.cuda.is_available(): torch.cuda.empty_cache()
 base = Qwen3_5ForConditionalGeneration.from_pretrained(MODEL_ID, dtype=dtype, attn_implementation="sdpa").to(DEVICE)
-restored = PeftModel.from_pretrained(base, RUN / "adapter")
+restored = PeftModel.from_pretrained(base, RUN / "adapter", is_trainable=True)
 assert predict(restored, processor, evaluation[0]) == reference
 print("Adapter reload OK:", reference)
 ''')]
 
+
+
+resnet.append(md('''<details><summary>Подсказка и ориентир</summary>
+
+Заморозка градиентов не останавливает обновление статистик BatchNorm. Проверьте режим backbone после вызова train(). При подсчёте средней ошибки учитывайте размер последнего пакета.
+
+Ориентир за 8 эпох — 214 верных ответов из 240 (89,17%). Результат зависит от инициализации и порядка примеров.
+</details>'''))
+vlm.append(md('''<details><summary>Подсказка и ориентир для yes/no</summary>
+
+Если B изначально нулевая, градиент A на первом шаге тоже нулевой. В labels оставьте ответ и конец сообщения. Маску padding берите из attention_mask.
+
+Ориентир после 100 шагов на 680 вопросах — 114 из 157 (72,61%), macro balanced accuracy 68,12%.
+</details>'''))
+vlm += [md('''## От одного слова к описанию
+
+Соберём короткие подписи из четырёх уверенно размеченных признаков. Это синтетические фразы. Пропущенный признак нельзя считать отрицательным. Сохраним прежнее разбиение по фотографиям.
+
+При **teacher forcing** модель видит правильное начало фразы. Каузальная маска позволяет за один проход предсказать каждый следующий токен, не подглядывая вперёд. При генерации модель продолжает собственный текст.
+'''),code('''
+def captions(questions):
+    groups = {}
+    for q in questions:
+        groups.setdefault(q["image"], {})[q["task"]] = q["answer"]
+    rows = []
+    for image, attrs in sorted(groups.items()):
+        if len(attrs) != 4:
+            continue
+        def state(key):
+            return "is" if attrs[key] == "yes" else "is not"
+        answer = (f"The bill {state('has_bill_shape::cone')} cone-shaped. "
+                  f"The breast {state('has_breast_color::white')} white. "
+                  f"The wing {state('has_wing_color::black')} black and "
+                  f"{state('has_wing_pattern::striped')} striped.")
+        rows.append(dict(image=image, question="Describe the bird in three sentences. "
+            "Is the bill cone-shaped? Is the breast white? Is the wing black, and is it striped?",
+            answer=answer))
+    return rows
+
+train_caps, val_caps = captions(train_qa), captions(val_qa)
+print(len(train_caps), len(val_caps), train_caps[0]["answer"])
+assert not {x["image"] for x in train_caps} & {x["image"] for x in val_caps}
+'''),
+exercise('''### TODO 3 — ошибка на каждом токене
+
+Верните вектор cross-entropy только для предсказываемых токенов ответа и конца сообщения. Входы имеют размеры [B,T,V] и [B,T].
+
+<details><summary>Подсказка</summary>Логиты позиции t предсказывают метку позиции t+1. После сдвига отберите позиции с меткой, отличной от −100. Используйте reduction="none".</details>''','''
+def token_losses(logits, labels):
+    targets = labels[:, 1:]
+    keep = targets != -100
+    return nn.functional.cross_entropy(logits[:, :-1][keep].float(), targets[keep], reduction="none")
+''','''
+def token_losses(logits, labels):
+    raise NotImplementedError("TODO: shift, mask, cross-entropy")
+'''),
+code('''
+toy = torch.tensor([[[0., 0.], [0., 2.], [3., 0.], [0., 0.]]])
+torch.testing.assert_close(token_losses(toy, torch.tensor([[-100,-100,1,0]])),
+                           torch.nn.functional.softplus(torch.tensor([-2., -3.])))
+'''),md('''### Короткий эксперимент по желанию
+
+Сначала выполните со значением 0. Затем попробуйте 20 шагов и повторите сравнение ниже. Обучение меняет адаптер в памяти. Сохранённый адаптер yes/no остаётся прежним. Для возврата загрузите его заново. Качество подписей на таком объёме данных заранее неизвестно.'''),
+code('''
+CAPTION_STEPS = 0
+if CAPTION_STEPS:
+    from dataclasses import replace
+    cap_args = replace(args, output_dir=str(RUN / "captions"), max_steps=CAPTION_STEPS,
+                       per_device_train_batch_size=1, gradient_accumulation_steps=2)
+    cap_trainer = Trainer(model=restored, args=cap_args, train_dataset=train_caps,
+                          data_collator=collator)
+    cap_trainer.train()
+    del cap_trainer
+'''),code('''
+@torch.no_grad()
+def inspect_caption(row):
+    restored.eval()
+    batch = {k:v.to(DEVICE) for k,v in collator([row]).items()}
+    output = restored(**batch)
+    labels = batch["labels"]
+    losses = token_losses(output.logits, labels)
+    torch.testing.assert_close(losses.mean(), output.loss.float(), atol=.01, rtol=.01)
+    print("Эталон:", row["answer"])
+    for token, prob in zip(labels[labels != -100].tolist(), (-losses).exp().tolist()):
+        print(f"{processor.decode([token])!r:18} {prob:6.1%} " + "█"*round(25*prob))
+    del output
+    prompt = processor.apply_chat_template(messages(row), tokenize=True, add_generation_prompt=True,
+        enable_thinking=False, return_dict=True, return_tensors="pt").to(DEVICE)
+    ids = restored.generate(**prompt, do_sample=False, max_new_tokens=64)
+    print("Генерация:", processor.decode(ids[0, prompt["input_ids"].shape[1]:], skip_special_tokens=True))
+
+sample = val_caps[0]
+inspect_caption(sample)
+other = next(x for x in val_caps if x["answer"] != sample["answer"])
+inspect_caption(dict(sample, image=other["image"]))
+'''),md('''Во втором прогоне меняется только фотография. Эталон намеренно остаётся прежним. Где сильнее меняется вероятность — на словах шаблона или на признаках? Поменяйте первое is на is not в эталоне и повторите опыт. Почему это может изменить следующие вероятности при teacher forcing, а свободная генерация при том же изображении остаётся прежней?''')]
 
 def write(name, cells, solved):
     result = []
